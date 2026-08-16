@@ -1,77 +1,110 @@
-Snake Game
+# 🐍 Snake Game
 
-A responsive Snake Game built with HTML, CSS, and JavaScript. The game works on both desktop and mobile devices with keyboard and on-screen controls.
+A responsive Snake Game built from scratch using **HTML, CSS, and JavaScript**. The game supports both desktop keyboard controls and mobile on-screen controls.
 
-Features
-🐍 Classic Snake gameplay
-🎮 Keyboard controls for desktop
-📱 On-screen controls for mobile
-🍎 Food collection
-🏆 High score system
-💾 High score saved using localStorage
-⏱️ Game timer
-🔄 Restart game functionality
-💀 Game over detection
-📱 Responsive design
-Controls
-Desktop
+## 🎮 Live Demo
+
+Play the game online:
+
+[Snake Game Live Demo](https://snake-game-delta-ebon-81.vercel.app/?utm_source=chatgpt.com)
+
+## 📸 Features
+
+* 🐍 Classic Snake gameplay
+* 🎮 Keyboard controls
+* 📱 Mobile on-screen controls
+* 🍎 Food collection
+* 🏆 Score system
+* 💾 High score saved using LocalStorage
+* ⏱️ Game timer
+* 💀 Game over detection
+* 🔄 Restart functionality
+* 📱 Responsive design
+
+## 🎮 Controls
+
+### Desktop
 
 Use the keyboard arrow keys:
 
-⬆️ Arrow Up
-⬇️ Arrow Down
-⬅️ Arrow Left
-➡️ Arrow Right
-Mobile
+* ⬆️ Arrow Up
+* ⬇️ Arrow Down
+* ⬅️ Arrow Left
+* ➡️ Arrow Right
+
+### Mobile
 
 Use the on-screen direction buttons:
 
+```text
        ↑
 
-
    ←   ↓   →
-Technologies Used
-HTML5
-CSS3
-JavaScript
-LocalStorage
-Project Structure
+```
+
+## 🛠️ Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript
+* LocalStorage
+
+## 📁 Project Structure
+
+```text
 snake-game/
 │
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
-How to Run
+```
+
+## 🚀 Run Locally
 
 Clone the repository:
 
+```bash
 git clone https://github.com/ashik-210/snake-game.git
+```
 
-Go into the project folder:
+Open the project:
 
+```bash
 cd snake-game
+```
 
-Then open index.html in your browser.
+Then open `index.html` in your browser.
 
-You can also use Live Server in VS Code for a better development experience.
+You can also use the **Live Server** extension in VS Code.
 
-How to Play
-Click Start Game.
-Control the snake using the arrow keys or mobile buttons.
-Eat the food to increase your score.
-Avoid hitting the boundaries.
-Try to achieve the highest score.
-High Score
+## 🧠 What I Practiced
 
-The high score is stored in the browser's localStorage, so it remains available even after refreshing the page.
+While building this project, I practiced:
 
-Author
+* DOM manipulation
+* JavaScript event handling
+* Game loop using `setInterval()`
+* Array-based snake movement
+* Collision detection
+* Random food generation
+* Score management
+* LocalStorage
+* Responsive CSS
+* Mobile controls
 
-Ashik
+## 🌐 Deployment
 
-GitHub: @ashik-210
+The project is deployed using Vercel.
 
-License
+**Live Demo:** [snake-game-delta-ebon-81.vercel.app](https://snake-game-delta-ebon-81.vercel.app/?utm_source=chatgpt.com)
+
+## 👨‍💻 Author
+
+**Ashik**
+
+GitHub: [ashik-210](https://github.com/ashik-210?utm_source=chatgpt.com)
+
+## 📄 License
 
 This project is open source and available for learning and personal use.
